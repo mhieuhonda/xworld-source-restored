@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/video_dialog_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fragment_container" android:layout_width="fill_parent" android:layout_height="617.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/ll_name" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_name" android:background="@drawable/video_dialog_bg" android:paddingLeft="18.0dip" android:paddingTop="22.0dip" android:paddingRight="18.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="18.0dip" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_logo" android:background="@drawable/video_icon_circle" android:padding="1.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@android:string/untitled" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:layout_gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="8.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

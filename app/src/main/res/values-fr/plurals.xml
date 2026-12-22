@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fg_notification_2_text_with_time">
+        <item quantity="other">Plus de %1$s en %2$d minutes!</item>
+        <item quantity="one">Plus de %1$s en %2$d minute!</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nouvelles notifications</item>
+        <item quantity="one">%d nouvelle notification</item>
+    </plurals>
+</resources>

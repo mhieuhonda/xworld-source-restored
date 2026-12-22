@@ -1,0 +1,13 @@
+// XWorld-restored: Tái cấu trúc từ XAPK build v3.2.042 (versionCode 143)
+// Khôi phục sau sự cố mất source code. Xem docs/RECOVERY_REPORT.md
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+plugins {
+    id 'com.android.application' version '8.13.0' apply false
+    id 'org.jetbrains.kotlin.android' version '2.2.20' apply false
+}

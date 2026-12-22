@@ -1,0 +1,5 @@
+package pro.xworld.app.ui.game;
+
+/* JADX INFO: loaded from: classes8.dex */
+public abstract /* synthetic */ class c {
+}

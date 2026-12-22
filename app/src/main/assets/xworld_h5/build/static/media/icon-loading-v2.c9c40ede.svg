@@ -1,0 +1,18 @@
+<svg fill="#fff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+  <circle cx="3" cy="10" r="2">
+    <animate attributeName="r"
+             values="2;3;2;2;2"
+             dur="1.0s" repeatCount="indefinite" begin="0"/>
+  </circle>
+  <circle cx="10" cy="10" r="2">
+    <animate attributeName="r"
+             values="2;3;2;2;2"
+             dur="1.0s" repeatCount="indefinite" begin="0.2"/>
+  </circle>
+  <circle cx="17" cy="10" r="2">
+    <animate attributeName="r"
+             values="2;3;2;2;2"
+             dur="1.0s" repeatCount="indefinite" begin="0.4"/>
+  </circle>
+
+</svg>

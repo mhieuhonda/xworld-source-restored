@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:background="@drawable/bg_dialog_biometric" android:paddingBottom="22.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="#ff121722" android:gravity="center" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="114.0dip" android:layout_marginRight="18.0dip" android:fontFamily="@font/inter_bold" android:layout_marginHorizontal="18.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff1b283c" android:gravity="start" android:id="@id/tv_sub_title" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="18.0dip" android:maxHeight="200.0dip" android:lineSpacingExtra="1.1999817dip" android:overScrollMode="never" android:fontFamily="@font/inter_regular" android:layout_marginHorizontal="18.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="18.0dip" android:layout_marginHorizontal="18.0dip">
+            <TextView android:enabled="true" android:textSize="16.0sp" android:textColor="#ff121722" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/btn_home_guide_cancel" android:layout_width="0.0dip" android:layout_height="48.0dip" android:text="@string/app_next_update" android:layout_weight="1.0" android:fontFamily="@font/inter_medium" android:layout_marginEnd="11.0dip" />
+            <TextView android:enabled="true" android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_sure" android:background="@drawable/btn_home_guide_next" android:layout_width="0.0dip" android:layout_height="48.0dip" android:text="@string/app_update" android:layout_weight="1.0" android:fontFamily="@font/inter_medium" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center|top" android:layout_width="173.0dip" android:layout_height="136.0dip" android:src="@mipmap/bg_update_app" android:scaleType="fitXY" android:contentDescription="@android:string/untitled" />
+</FrameLayout>

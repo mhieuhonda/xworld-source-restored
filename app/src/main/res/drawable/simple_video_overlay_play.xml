@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="30.0dip" android:width="30.0dip">
+        <bitmap android:src="@mipmap/ic_video_play" />
+    </item>
+</layer-list>

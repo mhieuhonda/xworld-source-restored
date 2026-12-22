@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_layout" android:background="@android:color/white" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <androidx.appcompat.widget.Toolbar android:gravity="center_vertical" android:id="@id/toolbar" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:contentInsetStartWithNavigation="0.0dip" app:contentInsetStartWithNavigation="0.0dip" app:popupTheme="@style/AppTheme.PopupOverlay" app:titleTextAppearance="@style/ToolBarTextAppearance">
+            <ImageView android:layout_gravity="right" android:id="@id/out" android:layout_width="48.0dip" android:layout_height="fill_parent" android:layout_marginRight="6.0dip" android:src="@mipmap/ic_actionbar_nft_out" android:scaleType="centerInside" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:padding="18.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/image" android:layout_width="fill_parent" android:layout_height="143.0dip" />
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="#ff121722" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:drawableRight="@mipmap/ic_wallet_nft_tag" android:drawablePadding="4.0dip" />
+                <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="8.0dip" />
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="#ff121722" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@string/wallet_nft_detail" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff848484" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_holder" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:ellipsize="middle" android:gravity="right" android:id="@id/holder" android:layout_width="90.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_holder" android:singleLine="true" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff848484" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_contact" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:ellipsize="middle" android:gravity="right" android:id="@id/contract" android:layout_width="90.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_holder" android:singleLine="true" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff848484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet_nft_number" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:gravity="right" android:id="@id/number" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_holder" android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff848484" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_chain" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:gravity="right" android:id="@id/chain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet_nft_holder" android:drawablePadding="4.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff848484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet_nft_standard" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:gravity="right" android:id="@id/standard" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wallet_nft_holder" android:layout_weight="1.0" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

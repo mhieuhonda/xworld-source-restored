@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fg_notification_2_text_with_time">
+        <item quantity="other">Mais %1$s em %2$d minutos!</item>
+        <item quantity="one">Mais %1$s em %2$d minuto!</item>
+    </plurals>
+</resources>

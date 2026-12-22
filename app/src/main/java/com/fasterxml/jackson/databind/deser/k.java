@@ -1,0 +1,14 @@
+package com.fasterxml.jackson.databind.deser;
+
+import com.fasterxml.jackson.databind.DeserializationContext;
+import com.fasterxml.jackson.databind.JsonMappingException;
+import com.fasterxml.jackson.databind.util.AccessPattern;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface k {
+    Object getAbsentValue(DeserializationContext deserializationContext) throws JsonMappingException;
+
+    AccessPattern getNullAccessPattern();
+
+    Object getNullValue(DeserializationContext deserializationContext) throws JsonMappingException;
+}

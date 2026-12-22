@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="9.0dip" android:layout_marginBottom="14.0dip">
+        <RadioButton android:textSize="12.0sp" android:textColor="@color/wallet_radio" android:gravity="center" android:id="@id/rb_hot" android:background="@drawable/btn_wallet_radio" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="28.0dip" android:button="@android:color/transparent" android:minWidth="72.0dip" android:text="@string/web3_hot" />
+        <RadioButton android:textSize="12.0sp" android:textColor="@color/wallet_radio" android:gravity="center" android:id="@id/rb_express" android:background="@drawable/btn_wallet_radio" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_marginLeft="8.0dip" android:button="@android:color/transparent" android:minWidth="72.0dip" android:text="@string/web3_express" />
+        <RadioButton android:textSize="12.0sp" android:textColor="@color/wallet_radio" android:gravity="center" android:id="@id/rb_newbie" android:background="@drawable/btn_wallet_radio" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_marginLeft="8.0dip" android:button="@android:color/transparent" android:minWidth="72.0dip" android:text="@string/web3_newbie" android:drawableLeft="@mipmap/ic_web3_newbie" android:drawablePadding="2.0dip" />
+    </RadioGroup>
+    <FrameLayout android:id="@id/fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

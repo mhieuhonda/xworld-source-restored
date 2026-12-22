@@ -1,0 +1,25 @@
+package kotlinx.coroutines.flow;
+
+import kotlin.Metadata;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
+@pb.d(c = "kotlinx.coroutines.flow.FlowKt__LimitKt", f = "Limit.kt", i = {0}, l = {71}, m = "emitAbort$FlowKt__LimitKt", n = {"ownershipMarker"}, s = {"L$0"})
+public final class FlowKt__LimitKt$emitAbort$1<T> extends ContinuationImpl {
+    Object L$0;
+    int label;
+    /* synthetic */ Object result;
+
+    public FlowKt__LimitKt$emitAbort$1(kotlin.coroutines.e<? super FlowKt__LimitKt$emitAbort$1> eVar) {
+        super(eVar);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(@NotNull Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        return FlowKt__LimitKt.emitAbort$FlowKt__LimitKt(null, null, null, this);
+    }
+}

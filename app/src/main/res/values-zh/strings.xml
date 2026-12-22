@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adjoe_please_wait">請稍等片刻…</string>
+    <string name="adjoe_sdk_channel_default_description">來自遊戲時光的通知</string>
+    <string name="adjoe_sdk_channel_default_name">遊戲時光</string>
+    <string name="adjoe_sdk_engagement_notification_text">玩%1$s以獲得獎勵！</string>
+    <string name="adjoe_sdk_engagement_notification_title">賺取 %1$s</string>
+    <string name="fg_notification_2_text_more_general">接著玩可以獲得更多%1$s！</string>
+    <string name="fg_notification_2_title_value_currency">+ %1$s %2$s</string>
+    <string name="fsm_mgp_loading_reload_game">重新加载</string>
+    <string name="fsm_mgp_loading_tip_fail">加载失败</string>
+    <string name="fsm_mgp_loading_tip_fail_upgrade">加载失败，请升级</string>
+    <string name="fsm_mgp_loading_tip_loading">正在加载…</string>
+    <string name="pir_reward_notification_text">繼續下去！</string>
+</resources>

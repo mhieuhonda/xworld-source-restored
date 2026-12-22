@@ -1,0 +1,94 @@
+package pro.xworld.app;
+
+import com.xworld.free.welfare.game.app.io.R;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class R$styleable {
+    public static int AvatarView_borderColor = 0;
+    public static int AvatarView_borderWidth = 1;
+    public static int CircleProgressView_animation = 0;
+    public static int CircleProgressView_capType = 1;
+    public static int CircleProgressView_duration = 2;
+    public static int CircleProgressView_endAngle = 3;
+    public static int CircleProgressView_needGradient = 4;
+    public static int CircleProgressView_progressBackgroundColor = 5;
+    public static int CircleProgressView_progressColor = 6;
+    public static int CircleProgressView_progressWidth = 7;
+    public static int CircleProgressView_startAngle = 8;
+    public static int CodeInputView_inputBg = 0;
+    public static int CodeInputView_inputCursorColor = 1;
+    public static int CodeInputView_inputHeight = 2;
+    public static int CodeInputView_inputNum = 3;
+    public static int CodeInputView_inputTxtColor = 4;
+    public static int CodeInputView_inputTxtSize = 5;
+    public static int DigitKeyboardView_keyBgColor = 0;
+    public static int DigitKeyboardView_keyHeight = 1;
+    public static int DigitKeyboardView_keyTxtColor = 2;
+    public static int DigitKeyboardView_keyTxtSize = 3;
+    public static int ExpandableTextView_prompt = 0;
+    public static int IndicatorView_indicator_count = 0;
+    public static int IndicatorView_indicator_margins = 1;
+    public static int IndicatorView_indicator_normal_color = 2;
+    public static int IndicatorView_indicator_normal_height = 3;
+    public static int IndicatorView_indicator_normal_width = 4;
+    public static int IndicatorView_indicator_select_color = 5;
+    public static int IndicatorView_indicator_select_height = 6;
+    public static int IndicatorView_indicator_select_width = 7;
+    public static int NoviceGuideLayout_fillet = 0;
+    public static int NoviceGuideLayout_novice_img_id = 1;
+    public static int NoviceGuideLayout_novice_next_id = 2;
+    public static int NoviceGuideLayout_novice_radius = 3;
+    public static int NoviceGuideLayout_novice_shape = 4;
+    public static int NoviceGuideLayout_novice_shape_id = 5;
+    public static int NoviceGuideLayout_width_order = 6;
+    public static int NoviceGuideLayout_width_weight = 7;
+    public static int PageNavigationView_navigationCenterMargin = 0;
+    public static int PageNavigationView_navigationPaddingBottom = 1;
+    public static int PageNavigationView_navigationPaddingTop = 2;
+    public static int RoundCircleFrameLayout_bottomLeft = 0;
+    public static int RoundCircleFrameLayout_bottomRight = 1;
+    public static int RoundCircleFrameLayout_is_bg_center_crop = 2;
+    public static int RoundCircleFrameLayout_is_circle = 3;
+    public static int RoundCircleFrameLayout_round_circle_background_color = 4;
+    public static int RoundCircleFrameLayout_round_circle_background_drawable = 5;
+    public static int RoundCircleFrameLayout_round_circle_shadowColor = 6;
+    public static int RoundCircleFrameLayout_round_circle_shadowOffsetX = 7;
+    public static int RoundCircleFrameLayout_round_circle_shadowOffsetY = 8;
+    public static int RoundCircleFrameLayout_round_circle_shadowSize = 9;
+    public static int RoundCircleFrameLayout_round_radius = 10;
+    public static int RoundCircleFrameLayout_topLeft = 11;
+    public static int RoundCircleFrameLayout_topRight = 12;
+    public static int SearchEditText_drawableDel = 0;
+    public static int ShapeLayout_shape_clip_drawable = 0;
+    public static int ShapeRoundLayout_shape_round_borderColor = 0;
+    public static int ShapeRoundLayout_shape_round_borderWidth = 1;
+    public static int ShapeRoundLayout_shape_round_bottomLeftRadius = 2;
+    public static int ShapeRoundLayout_shape_round_bottomRightRadius = 3;
+    public static int ShapeRoundLayout_shape_round_radius = 4;
+    public static int ShapeRoundLayout_shape_round_topLeftRadius = 5;
+    public static int ShapeRoundLayout_shape_round_topRightRadius = 6;
+    public static int ShapeRoundLayout_shape_round_type = 7;
+    public static int ShimmerLayout_shimmer_angle = 0;
+    public static int ShimmerLayout_shimmer_animation_duration = 1;
+    public static int ShimmerLayout_shimmer_auto_start = 2;
+    public static int ShimmerLayout_shimmer_color = 3;
+    public static int ShimmerLayout_shimmer_gradient_center_color_width = 4;
+    public static int ShimmerLayout_shimmer_mask_width = 5;
+    public static int ShimmerLayout_shimmer_reverse_animation = 6;
+    public static int[] AvatarView = {R.attr.borderColor, R.attr.borderWidth};
+    public static int[] CircleProgressView = {R.attr.animation, R.attr.capType, R.attr.duration, R.attr.endAngle, R.attr.needGradient, R.attr.progressBackgroundColor, R.attr.progressColor, R.attr.progressWidth, R.attr.startAngle};
+    public static int[] CodeInputView = {R.attr.inputBg, R.attr.inputCursorColor, R.attr.inputHeight, R.attr.inputNum, R.attr.inputTxtColor, R.attr.inputTxtSize};
+    public static int[] DigitKeyboardView = {R.attr.keyBgColor, R.attr.keyHeight, R.attr.keyTxtColor, R.attr.keyTxtSize};
+    public static int[] ExpandableTextView = {R.attr.prompt};
+    public static int[] IndicatorView = {R.attr.indicator_count, R.attr.indicator_margins, R.attr.indicator_normal_color, R.attr.indicator_normal_height, R.attr.indicator_normal_width, R.attr.indicator_select_color, R.attr.indicator_select_height, R.attr.indicator_select_width};
+    public static int[] NoviceGuideLayout = {R.attr.fillet, R.attr.novice_img_id, R.attr.novice_next_id, R.attr.novice_radius, R.attr.novice_shape, R.attr.novice_shape_id, R.attr.width_order, R.attr.width_weight};
+    public static int[] PageNavigationView = {R.attr.navigationCenterMargin, R.attr.navigationPaddingBottom, R.attr.navigationPaddingTop};
+    public static int[] RoundCircleFrameLayout = {R.attr.bottomLeft, R.attr.bottomRight, R.attr.is_bg_center_crop, R.attr.is_circle, R.attr.round_circle_background_color, R.attr.round_circle_background_drawable, R.attr.round_circle_shadowColor, R.attr.round_circle_shadowOffsetX, R.attr.round_circle_shadowOffsetY, R.attr.round_circle_shadowSize, R.attr.round_radius, R.attr.topLeft, R.attr.topRight};
+    public static int[] SearchEditText = {R.attr.drawableDel};
+    public static int[] ShapeLayout = {R.attr.shape_clip_drawable};
+    public static int[] ShapeRoundLayout = {R.attr.shape_round_borderColor, R.attr.shape_round_borderWidth, R.attr.shape_round_bottomLeftRadius, R.attr.shape_round_bottomRightRadius, R.attr.shape_round_radius, R.attr.shape_round_topLeftRadius, R.attr.shape_round_topRightRadius, R.attr.shape_round_type};
+    public static int[] ShimmerLayout = {R.attr.shimmer_angle, R.attr.shimmer_animation_duration, R.attr.shimmer_auto_start, R.attr.shimmer_color, R.attr.shimmer_gradient_center_color_width, R.attr.shimmer_mask_width, R.attr.shimmer_reverse_animation};
+
+    private R$styleable() {
+    }
+}

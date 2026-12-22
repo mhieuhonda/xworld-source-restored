@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/top_bar" android:layout_width="fill_parent" android:layout_height="90.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_wallet" android:layout_width="wrap_content" android:layout_height="48.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <RelativeLayout android:id="@id/rl_xusd" android:background="@drawable/bg_wallet_num" android:layout_width="wrap_content" android:layout_height="26.0dip" android:paddingStart="4.0dip" android:paddingEnd="6.0dip">
+            <ImageView android:id="@id/iv_xusd" android:padding="2.0dip" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/ic_wallet_symbol_usdt" android:layout_centerVertical="true" android:contentDescription="@android:string/untitled" />
+            <TextView android:gravity="center_vertical" android:id="@id/tv_xusd" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/empty_data" android:includeFontPadding="false" android:fontFamily="@font/d_din_pro_700_bold" android:layout_marginStart="2.0dip" android:layout_toEndOf="@id/iv_xusd" style="@style/TextHomeStyle" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_xct" android:background="@drawable/bg_wallet_num" android:layout_width="wrap_content" android:layout_height="26.0dip" android:paddingStart="4.0dip" android:paddingEnd="6.0dip" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/iv_xct" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/ic_xct" android:layout_centerVertical="true" android:contentDescription="@android:string/untitled" />
+            <TextView android:gravity="center_vertical" android:id="@id/tv_xct" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/empty_data" android:includeFontPadding="false" android:fontFamily="@font/d_din_pro_700_bold" android:layout_marginStart="2.0dip" android:layout_toEndOf="@id/iv_xct" style="@style/TextHomeStyle" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_xbuild" android:background="@drawable/bg_wallet_num" android:layout_width="wrap_content" android:layout_height="26.0dip" android:paddingStart="4.0dip" android:paddingEnd="6.0dip" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/iv_xbuild" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/ic_build" android:layout_centerVertical="true" android:contentDescription="@android:string/untitled" />
+            <TextView android:gravity="center_vertical" android:id="@id/tv_xbuild" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/empty_data" android:includeFontPadding="false" android:fontFamily="@font/d_din_pro_700_bold" android:layout_marginStart="2.0dip" android:layout_toEndOf="@id/iv_xbuild" style="@style/TextHomeStyle" />
+        </RelativeLayout>
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/invite_box" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dip">
+            <ImageView android:id="@id/iv_invite" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_margin="4.0dip" android:src="@mipmap/ic_task_invite" android:contentDescription="@android:string/untitled" />
+            <TextView android:gravity="center" android:layout_gravity="end" android:id="@id/tv_invite_box" android:background="@drawable/bg_unread" android:paddingLeft="3.5dip" android:paddingRight="3.5dip" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="10.0dip" android:fontFamily="@font/inter_regular" style="@style/TextHomeSmallStyle" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/message_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" android:layout_marginEnd="11.0dip">
+            <ImageView android:id="@id/iv_message" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:src="@mipmap/ic_message_box" android:contentDescription="@android:string/untitled" android:layout_marginEnd="8.0dip" android:layout_marginVertical="4.0dip" />
+            <TextView android:gravity="center" android:layout_gravity="end" android:id="@id/tv_unread" android:background="@drawable/bg_unread" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:fontFamily="@font/inter_regular" style="@style/TextHomeSmallStyle" />
+        </FrameLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/iv_open_drawer" android:padding="3.0dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/ic_main_drawer" android:contentDescription="@android:string/untitled" android:layout_marginStart="12.0dip" app:layout_constraintBottom_toBottomOf="@id/ll_wallet" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/ll_wallet" />
+</androidx.constraintlayout.widget.ConstraintLayout>

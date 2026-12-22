@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:background="#70000000" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_gravity="center_vertical" android:background="@drawable/bg_capture_image" android:padding="2.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginRight="25.0dip" android:layout_weight="1.0">
+            <ImageView android:id="@id/image" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" />
+            <ImageView android:layout_gravity="left|bottom" android:background="@drawable/bg_capture_zoom_in" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_capture_zoom_in" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="32.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/capture_report_title" />
+            <TextView android:textSize="10.0sp" android:textColor="#ffff4a3f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/capture_report_notice" android:drawableLeft="@mipmap/ic_capture_report_notice" android:drawablePadding="6.0dip" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/inputs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="61.0dip">
+                <androidx.appcompat.widget.AppCompatButton android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/btn_playing" android:background="@drawable/btn_capture_report_playing" android:layout_width="0.0dip" android:layout_height="42.0dip" android:text="@string/capture_report_playing" android:layout_weight="1.0" android:textAllCaps="false" />
+                <androidx.appcompat.widget.AppCompatButton android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/btn_upload" android:background="@drawable/btn_capture_report_upload" android:layout_width="0.0dip" android:layout_height="42.0dip" android:layout_marginLeft="25.0dip" android:text="@string/capture_report_upload" android:layout_weight="1.0" android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <FrameLayout android:id="@id/preview" android:background="@android:color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/image_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+        <ImageView android:layout_gravity="right|top" android:id="@id/zoom_out" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginRight="22.0dip" android:src="@mipmap/ic_capture_zoom_out" />
+    </FrameLayout>
+</FrameLayout>

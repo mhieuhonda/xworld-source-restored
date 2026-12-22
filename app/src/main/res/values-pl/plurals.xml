@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fg_notification_2_text_with_time">
+        <item quantity="other">Więcej %1$s za %2$d minut!</item>
+        <item quantity="one">Więcej %1$s za %2$d minutę</item>
+        <item quantity="few">Więcej %1$s za %2$d minuty!</item>
+        <item quantity="many">Więcej %1$s za %2$d minut!</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nowego powiadomienia</item>
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+    </plurals>
+</resources>

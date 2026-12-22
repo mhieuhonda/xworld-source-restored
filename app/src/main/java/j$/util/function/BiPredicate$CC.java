@@ -1,0 +1,23 @@
+package j$.util.function;
+
+import j$.util.C1229q;
+import j$.util.Objects;
+import java.util.function.BiPredicate;
+
+/* JADX INFO: renamed from: j$.util.function.BiPredicate$-CC, reason: invalid class name */
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class BiPredicate$CC {
+    public static BiPredicate $default$and(BiPredicate biPredicate, BiPredicate biPredicate2) {
+        Objects.requireNonNull(biPredicate2);
+        return new a(biPredicate, biPredicate2, 1);
+    }
+
+    public static BiPredicate $default$negate(BiPredicate biPredicate) {
+        return new C1229q(1, biPredicate);
+    }
+
+    public static BiPredicate $default$or(BiPredicate biPredicate, BiPredicate biPredicate2) {
+        Objects.requireNonNull(biPredicate2);
+        return new a(biPredicate, biPredicate2, 0);
+    }
+}

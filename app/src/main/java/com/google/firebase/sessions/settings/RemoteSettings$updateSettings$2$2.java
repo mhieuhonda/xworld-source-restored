@@ -1,0 +1,48 @@
+package com.google.firebase.sessions.settings;
+
+import android.util.Log;
+import androidx.core.app.v;
+import com.google.firebase.sessions.FirebaseSessions;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.coroutines.e;
+import kotlin.coroutines.intrinsics.a;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlin.l;
+import pb.d;
+
+/* JADX INFO: loaded from: classes5.dex */
+@Metadata(d1 = {"\u0000\f\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\n"}, d2 = {"<anonymous>", "", v.CATEGORY_MESSAGE, ""}, k = 3, mv = {2, 0, 0}, xi = 48)
+@d(c = "com.google.firebase.sessions.settings.RemoteSettings$updateSettings$2$2", f = "RemoteSettings.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+public final class RemoteSettings$updateSettings$2$2 extends SuspendLambda implements Function2<String, e<? super Unit>, Object> {
+    /* synthetic */ Object L$0;
+    int label;
+
+    public RemoteSettings$updateSettings$2$2(e<? super RemoteSettings$updateSettings$2$2> eVar) {
+        super(2, eVar);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final e<Unit> create(Object obj, e<?> eVar) {
+        RemoteSettings$updateSettings$2$2 remoteSettings$updateSettings$2$2 = new RemoteSettings$updateSettings$2$2(eVar);
+        remoteSettings$updateSettings$2$2.L$0 = obj;
+        return remoteSettings$updateSettings$2$2;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        a.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        l.throwOnFailure(obj);
+        Log.e(FirebaseSessions.TAG, "Error failed to fetch the remote configs: " + ((String) this.L$0));
+        return Unit.INSTANCE;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(String str, e<? super Unit> eVar) {
+        return ((RemoteSettings$updateSettings$2$2) create(str, eVar)).invokeSuspend(Unit.INSTANCE);
+    }
+}

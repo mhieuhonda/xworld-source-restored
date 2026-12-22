@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/top_bar" android:layout_width="fill_parent" android:layout_height="?android:actionBarSize" layout="@layout/tabbar_layout" />
+    <FrameLayout android:id="@id/bottom_bar" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:id="@id/tv_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" />
+        <androidx.appcompat.widget.AppCompatButton android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ff121722" android:gravity="center" android:layout_gravity="right|center" android:id="@id/btn_next" android:background="@drawable/btn_next" android:layout_width="76.0dip" android:layout_height="32.0dip" android:layout_marginRight="18.0dip" android:text="@string/select_next" />
+    </FrameLayout>
+    <GridView android:id="@id/photo_gridview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:listSelector="@android:color/transparent" android:cacheColorHint="@android:color/transparent" android:horizontalSpacing="2.0dip" android:verticalSpacing="2.0dip" android:stretchMode="columnWidth" android:numColumns="3" android:layout_above="@id/bottom_bar" android:layout_below="@id/top_bar" />
+    <ViewStub android:id="@id/floder_stub" android:layout="@layout/fload_list_layout_stub" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/top_bar" />
+</RelativeLayout>

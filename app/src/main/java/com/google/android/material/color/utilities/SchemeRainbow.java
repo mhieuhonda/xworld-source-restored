@@ -1,0 +1,8 @@
+package com.google.android.material.color.utilities;
+
+/* JADX INFO: loaded from: classes4.dex */
+public class SchemeRainbow extends DynamicScheme {
+    public SchemeRainbow(Hct hct, boolean z10, double d10) {
+        super(hct, Variant.RAINBOW, z10, d10, TonalPalette.fromHueAndChroma(hct.getHue(), 48.0d), TonalPalette.fromHueAndChroma(hct.getHue(), 16.0d), TonalPalette.fromHueAndChroma(MathUtils.sanitizeDegreesDouble(hct.getHue() + 60.0d), 24.0d), TonalPalette.fromHueAndChroma(hct.getHue(), androidx.camera.video.b.AUDIO_AMPLITUDE_NONE), TonalPalette.fromHueAndChroma(hct.getHue(), androidx.camera.video.b.AUDIO_AMPLITUDE_NONE));
+    }
+}

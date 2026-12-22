@@ -1,0 +1,11 @@
+package com.google.common.cache;
+
+import com.google.common.annotations.GwtCompatible;
+
+/* JADX INFO: loaded from: classes3.dex */
+@ElementTypesAreNonnullByDefault
+@FunctionalInterface
+@GwtCompatible
+public interface Weigher<K, V> {
+    int weigh(K k10, V v10);
+}

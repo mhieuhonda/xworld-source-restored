@@ -1,0 +1,36 @@
+package io.opencensus.metrics.export;
+
+import io.opencensus.internal.Utils;
+import io.opencensus.metrics.LabelKey;
+import j$.util.DesugarCollections;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes6.dex */
+public abstract class MetricDescriptor {
+
+    public enum Type {
+        GAUGE_INT64,
+        GAUGE_DOUBLE,
+        GAUGE_DISTRIBUTION,
+        CUMULATIVE_INT64,
+        CUMULATIVE_DOUBLE,
+        CUMULATIVE_DISTRIBUTION,
+        SUMMARY
+    }
+
+    public static MetricDescriptor create(String str, String str2, String str3, Type type, List<LabelKey> list) {
+        Utils.checkListElementNotNull((List) Utils.checkNotNull(list, "labelKeys"), "labelKey");
+        return new AutoValue_MetricDescriptor(str, str2, str3, type, DesugarCollections.unmodifiableList(new ArrayList(list)));
+    }
+
+    public abstract String getDescription();
+
+    public abstract List<LabelKey> getLabelKeys();
+
+    public abstract String getName();
+
+    public abstract Type getType();
+
+    public abstract String getUnit();
+}

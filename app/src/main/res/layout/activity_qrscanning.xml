@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_layout" android:background="@android:color/black" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <androidx.appcompat.widget.Toolbar android:gravity="center_vertical" android:id="@id/toolbar" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:contentInsetStart="0.0dip" android:contentInsetLeft="0.0dip" android:contentInsetStartWithNavigation="0.0dip" app:contentInsetStartWithNavigation="0.0dip" app:popupTheme="@style/AppTheme.PopupOverlay" app:titleTextAppearance="@style/ToolBarTextAppearance">
+            <ImageView android:layout_gravity="right" android:id="@id/help" android:layout_width="48.0dip" android:layout_height="fill_parent" android:layout_marginRight="6.0dip" android:src="@mipmap/ic_actionbar_help_white" android:scaleType="centerInside" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <pro.xworld.app.views.qrview.DecoratedBarcodeView android:id="@id/zxing_barcode_scanner" android:layout_width="fill_parent" android:layout_height="fill_parent" app:zxing_framing_rect_height="236.0dip" app:zxing_framing_rect_width="236.0dip" app:zxing_preview_scaling_strategy="centerCrop" app:zxing_scanner_layout="@layout/qrscanning_zxing_barcode_scanner" app:zxing_use_texture_view="false" />
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" android:text="Wallet Connect" android:drawableLeft="@mipmap/ic_qrscanning_walletconnect" android:drawablePadding="8.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <FrameLayout android:id="@id/connection" android:background="@drawable/bg_connection" android:visibility="gone" android:layout_width="172.0dip" android:layout_height="48.0dip" android:layout_marginBottom="110.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/tv_connection_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

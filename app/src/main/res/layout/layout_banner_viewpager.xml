@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <pro.xworld.app.views.IndicatorView android:gravity="center" android:layout_gravity="start|bottom" android:id="@id/iv_indicator" android:layout_width="wrap_content" android:layout_height="3.0dip" android:layout_marginBottom="5.0dip" android:layout_marginStart="14.0dip" app:indicator_margins="2.0dip" app:indicator_normal_color="@drawable/banner_indicator_normal" app:indicator_normal_height="3.0dip" app:indicator_normal_width="3.0dip" app:indicator_select_color="@drawable/banner_indicator_selected" app:indicator_select_height="3.0dip" app:indicator_select_width="8.0dip" app:layout_constraintBottom_toTopOf="@id/tv_sure" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</merge>

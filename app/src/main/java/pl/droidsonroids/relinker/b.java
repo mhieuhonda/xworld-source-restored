@@ -1,0 +1,59 @@
+package pl.droidsonroids.relinker;
+
+import android.content.Context;
+import java.io.File;
+
+/* JADX INFO: loaded from: classes7.dex */
+public abstract class b {
+
+    public interface a {
+        void installLibrary(Context context, String[] strArr, String str, File file, pl.droidsonroids.relinker.c cVar);
+    }
+
+    /* JADX INFO: renamed from: pl.droidsonroids.relinker.b$b, reason: collision with other inner class name */
+    public interface InterfaceC0526b {
+        void loadLibrary(String str);
+
+        void loadPath(String str);
+
+        String mapLibraryName(String str);
+
+        String[] supportedAbis();
+
+        String unmapLibraryName(String str);
+    }
+
+    public interface c {
+    }
+
+    public interface d {
+    }
+
+    public static pl.droidsonroids.relinker.c force() {
+        return new pl.droidsonroids.relinker.c().force();
+    }
+
+    public static void loadLibrary(Context context, String str) {
+        loadLibrary(context, str, null, null);
+    }
+
+    public static pl.droidsonroids.relinker.c log(d dVar) {
+        return new pl.droidsonroids.relinker.c().log(dVar);
+    }
+
+    public static pl.droidsonroids.relinker.c recursively() {
+        return new pl.droidsonroids.relinker.c().recursively();
+    }
+
+    public static void loadLibrary(Context context, String str, String str2) {
+        loadLibrary(context, str, str2, null);
+    }
+
+    public static void loadLibrary(Context context, String str, c cVar) {
+        loadLibrary(context, str, null, cVar);
+    }
+
+    public static void loadLibrary(Context context, String str, String str2, c cVar) {
+        new pl.droidsonroids.relinker.c().loadLibrary(context, str, str2, cVar);
+    }
+}

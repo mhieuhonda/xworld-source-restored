@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/content" android:background="?android:selectableItemBackground" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/divider" android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="53.0dip" android:layout_marginRight="11.0dip" />
+    <RelativeLayout android:id="@id/user_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/divider">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/avatar_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="18.0dip">
+            <pro.xworld.app.widget.MemberAvatarView android:id="@id/avatar_view" android:layout_width="32.0dip" android:layout_height="32.0dip" app:borderColor="#ff01050e" app:borderWidth="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="40.0dip">
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff121722" android:gravity="center_vertical" android:id="@id/tv_nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="5.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="9.0sp" android:textColor="#ff8c8c8c" android:orientation="horizontal" android:id="@id/tv_unlike_num" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="0.0dip" android:layout_height="34.0dip" android:drawableLeft="@mipmap/ic_reply_unlike" android:drawablePadding="0.0dip" android:layout_alignTop="@id/avatar_layout" android:layout_alignParentRight="true" />
+        <TextView android:textSize="11.0sp" android:textColor="#ff848484" android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tv_like_num" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="34.0dip" android:layout_marginRight="18.0dip" android:drawableLeft="@mipmap/ic_reply_like" android:drawablePadding="3.0dip" android:layout_toLeftOf="@id/tv_unlike_num" android:layout_alignTop="@id/avatar_layout" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/content_medias" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginRight="20.0dip" android:layout_below="@id/user_info">
+        <pro.xworld.app.widget.ExpandableTextView android:textSize="14.0sp" android:textColor="#ff121722" android:ellipsize="end" android:id="@id/tv_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="4" android:lineSpacingMultiplier="1.2" />
+        <pro.xworld.app.adapter.post.PostMediasLayout android:id="@id/medias_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/comment_bottom" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="55.0dip" android:layout_marginTop="10.0dip" android:layout_below="@id/content_medias">
+        <TextView android:textSize="12.0sp" android:textColor="#ff989898" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff989898" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" · " android:singleLine="true" />
+        <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="#ff6d6d6d" android:id="@id/tv_reply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/post_reply" />
+    </LinearLayout>
+</RelativeLayout>

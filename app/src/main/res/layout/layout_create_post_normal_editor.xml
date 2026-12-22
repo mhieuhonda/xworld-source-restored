@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <pro.xworld.app.ui.postcreate.CreateUploadPicsLayout android:id="@id/upload_pics" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="13.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="13.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="18.0dip">
+                <EditText android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff121722" android:textColorHint="#ffcacaca" android:gravity="top" android:id="@id/edt_title" android:background="@android:color/transparent" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:scrollbars="none" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="@string/create_post_title_hint" android:layout_weight="1.0" android:useLocalePreferredLineHeightForMinimum="false" />
+                <ImageView android:id="@id/clear_title" android:padding="5.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_post_title_clear" />
+                <TextView android:textSize="11.0sp" android:textColor="#ff5b5e64" android:id="@id/tv_title_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" />
+            </LinearLayout>
+            <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="18.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="7.0dip" />
+            <EditText android:textSize="14.0sp" android:textColor="#ff121722" android:textColorHint="#ffcacaca" android:gravity="top" android:id="@id/edt_content" android:background="@android:color/transparent" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:hint="@string/create_post_text_hint" android:minLines="1" android:lineSpacingMultiplier="1.2" android:useLocalePreferredLineHeightForMinimum="false" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

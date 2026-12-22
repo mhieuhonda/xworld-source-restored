@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="FaceTec_accessibility_cancel_button">Avbryt</string>
+    <string name="FaceTec_accessibility_torch_button">Bytt lys</string>
+    <string name="FaceTec_action_accept_photo">GODTA</string>
+    <string name="FaceTec_action_im_ready">JEG ER KLAR</string>
+    <string name="FaceTec_action_ok">OK</string>
+    <string name="FaceTec_action_retake_photo">PRØV EN GANG TIL</string>
+    <string name="FaceTec_action_select_id_card">BILDE-ID</string>
+    <string name="FaceTec_action_select_passport">PASS</string>
+    <string name="FaceTec_action_take_photo">TA BILDE</string>
+    <string name="FaceTec_camera_permission_enable_camera">AKTIVER KAMERA</string>
+    <string name="FaceTec_camera_permission_header">Aktiver kamera</string>
+    <string name="FaceTec_camera_permission_launch_settings">GÅ TIL INNSTILLINGER</string>
+    <string name="FaceTec_camera_permission_message_auth">Kameratillatelsene din er deaktivert. Tapp nedenfor for å endre innstillingene.</string>
+    <string name="FaceTec_camera_permission_message_enroll">Aktiver selfie-kameraet ditt.</string>
+    <string name="FaceTec_feedback_center_face">Sentrer ansiktet</string>
+    <string name="FaceTec_feedback_face_not_found">Ram inn ansiktet</string>
+    <string name="FaceTec_feedback_face_not_looking_straight_ahead">Se rett frem</string>
+    <string name="FaceTec_feedback_face_not_upright">Hold hodet rett</string>
+    <string name="FaceTec_feedback_hold_steady">Hold stille</string>
+    <string name="FaceTec_feedback_move_phone_away">Gå bakover</string>
+    <string name="FaceTec_feedback_move_phone_closer">Gå fremover</string>
+    <string name="FaceTec_feedback_move_phone_even_closer">Enda nærmer</string>
+    <string name="FaceTec_feedback_move_phone_to_eye_level">Løft kameraet til øyehøyde</string>
+    <string name="FaceTec_feedback_use_even_lighting">Belys ansiktet jevnere</string>
+    <string name="FaceTec_idscan_capture_hold_steady_message">Hold stille</string>
+    <string name="FaceTec_idscan_capture_id_card_back_instruction_message">Vis baksiden av bilde-ID</string>
+    <string name="FaceTec_idscan_capture_id_card_front_instruction_message">Vis fremsiden av bilde-ID</string>
+    <string name="FaceTec_idscan_capture_passport_instruction_message">Vis ID-bildeside, sørg for at ID-en er i fokus</string>
+    <string name="FaceTec_idscan_capture_tap_to_focus_message">"Tapp på skjermen for å fokusere.
+ID-en behandles av et automatisert system for å avgjøre om den er gyldig"</string>
+    <string name="FaceTec_idscan_review_id_card_back_instruction_message">Bekreft at bildet er tydelig - leselig</string>
+    <string name="FaceTec_idscan_review_id_card_front_instruction_message">Bekreft at bildet er tydelig - leselig</string>
+    <string name="FaceTec_idscan_review_passport_instruction_message">Bekreft at bildet er tydelig - leselig</string>
+    <string name="FaceTec_idscan_type_selection_header">Velg dokumenttype for ID</string>
+    <string name="FaceTec_instructions_header_ready">"Ram inn ansiktet ditt
+i området nedenfor"</string>
+    <string name="FaceTec_instructions_message_ready">"Sørg for at ansiktet er tydelig.
+Hold et nøytralt uttrykk (ikke smil)."</string>
+    <string name="FaceTec_result_facemap_upload_message">Laster opp kryptert data</string>
+    <string name="FaceTec_result_idscan_unsuccess_message">ID-bildet stemmer ikke overens med brukerens ansikt</string>
+    <string name="FaceTec_result_idscan_upload_message">Laster opp kryptert ID-skann</string>
+    <string name="FaceTec_result_success_message">Vellykket</string>
+    <string name="FaceTec_retry_header">La oss prøve det igjen</string>
+    <string name="FaceTec_retry_ideal_image_label">Ideell posisjon</string>
+    <string name="FaceTec_retry_instruction_message_1">Nøytralt uttrykk, uten smil</string>
+    <string name="FaceTec_retry_instruction_message_2">Ikke mys eller bruk sterkt lys</string>
+    <string name="FaceTec_retry_instruction_message_3">Fjern tilbehør (f.eks. solbriller, maske)</string>
+    <string name="FaceTec_retry_subheader_message">"Ta en titt på bildet og korriger omgivelsene.
+Merk! Du har begrenset antall forsøk."</string>
+    <string name="FaceTec_retry_your_image_label">Din selfie</string>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/bg_step_permission_dialog" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff1b283c" android:gravity="center" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginTop="10.0dip" android:text="请选择国家/语言" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_change_country" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="只切换国家" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_change_language" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="只切换语言" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_change_all" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="切换国家和语言\n(defalut)" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_zh" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="中国(zh-CN)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_vi" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="越南(vi-VN)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_en" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="菲律宾(en-US)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_pt" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="巴西(pt-BR)" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_in" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="印尼(id-ID)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_th" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="泰国(th-TH)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_my" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="马来(ms-MY)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_ru" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="俄罗斯(ru-RU)" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_mx" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="墨西哥(es-MX)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_us" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="美国(en-US)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_ko" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="韩国(ko-KR)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_ja" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="日本(ja-JP)" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_pk" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="巴基斯坦(en-PK)" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_bn" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="孟加拉(en-BD)" android:layout_weight="1.0" />
+        <View android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <View android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff373e4e" android:gravity="center" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="#ffe3ecf8" android:layout_width="fill_parent" android:layout_height="6.0dip" android:layout_marginTop="2.0dip" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff1b283c" android:gravity="center" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginTop="10.0dip" android:text="请选择web地址" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_web" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="web" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_test1" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="test" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_test2" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="test2" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="#ffe3ecf8" android:layout_width="fill_parent" android:layout_height="6.0dip" android:layout_marginTop="2.0dip" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff1b283c" android:gravity="center" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginTop="10.0dip" android:text="请选择来源" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_default" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="default" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_organic" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="organic" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_invites" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="invites" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_google" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="google" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_test" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="test" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:id="@id/tv_empty" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="null" android:layout_weight="1.0" />
+        <View android:background="#ffe3ecf8" android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <View android:layout_width="1.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff373e4e" android:gravity="center" android:background="?android:selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="#ffe3ecf8" android:layout_width="fill_parent" android:layout_height="6.0dip" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff1b283c" android:gravity="center" android:id="@id/tv_cancel" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="50.0dip" android:text="确定" />
+</LinearLayout>

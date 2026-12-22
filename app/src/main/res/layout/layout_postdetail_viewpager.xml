@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <pro.xworld.app.views.IndicatorView android:gravity="center" android:id="@id/iv_indicator" android:layout_width="fill_parent" android:layout_height="3.0dip" android:layout_marginTop="5.0dip" app:indicator_margins="4.0dip" app:indicator_normal_color="@color/post_indicator_normal_color" app:indicator_normal_height="3.0dip" app:indicator_normal_width="8.0dip" app:indicator_select_color="@color/post_indicator_select_color" app:indicator_select_height="3.0dip" app:indicator_select_width="8.0dip" app:layout_constraintBottom_toTopOf="@id/tv_sure" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="right|top" android:id="@id/tv_indicator" android:background="@drawable/bg_post_text_indicator" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="18.0dip" />
+</merge>

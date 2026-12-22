@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_privacy" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="#ff121722" android:gravity="start" android:layout_gravity="center" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="112.0dip" android:layout_marginRight="18.0dip" android:text="@string/interest_guide_title" android:layout_marginHorizontal="18.0dip" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff848484" android:gravity="start" android:layout_gravity="center" android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="18.0dip" android:text="@string/interest_guide_subtitle" android:lineSpacingExtra="1.1999817dip" android:layout_marginHorizontal="18.0dip" app:layout_constraintTop_toBottomOf="@id/title" />
+        <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="38.0dip" android:layout_marginBottom="15.0dip" android:overScrollMode="never" app:layout_constraintBottom_toTopOf="@id/submit" app:layout_constraintTop_toBottomOf="@id/subtitle">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginHorizontal="18.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/game" android:background="@drawable/bg_interest_check" android:layout_width="fill_parent" android:layout_height="108.0dip" android:checked="true">
+                    <ImageView android:id="@id/game_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/ic_interest_game" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/game_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/interest_game" />
+                        <TextView android:textSize="12.0sp" android:id="@id/game_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/interest_game_desc" />
+                    </LinearLayout>
+                    <ImageView android:id="@id/game_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="22.0dip" android:src="@mipmap/ic_interest_checked" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/web3" android:background="@drawable/bg_interest_check" android:layout_width="fill_parent" android:layout_height="108.0dip" android:layout_marginTop="18.0dip" android:checked="true">
+                    <ImageView android:id="@id/web3_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/ic_interest_web3" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/web3_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/interest_web3" />
+                        <TextView android:textSize="12.0sp" android:id="@id/web3_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/interest_web3_desc" />
+                    </LinearLayout>
+                    <ImageView android:id="@id/web3_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="22.0dip" android:src="@mipmap/ic_interest_checked" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/submit" android:background="@drawable/btn_home_guide_next" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="42.0dip" android:text="@string/interest_guide_submit" android:layout_marginHorizontal="18.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

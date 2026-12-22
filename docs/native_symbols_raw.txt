@@ -1,0 +1,192 @@
+===== libdatastore_shared_counter.so =====
+--- exported JNI symbols (Java_*) ---
+000008b5 T Java_androidx_datastore_core_NativeSharedCounter_nativeCreateSharedCounter
+00000939 T Java_androidx_datastore_core_NativeSharedCounter_nativeGetCounterValue
+00000945 T Java_androidx_datastore_core_NativeSharedCounter_nativeIncrementAndGetCounterValue
+00000871 T Java_androidx_datastore_core_NativeSharedCounter_nativeTruncateFile
+--- build comment ---
+String dump of section '.comment':
+  [     0]  Linker: LLD 14.0.7
+  [    13]  Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6)
+
+===== libencrypt.so =====
+--- exported JNI symbols (Java_*) ---
+0003db15 T JNI_OnLoad
+0003c189 T Java_com_xb_nativelib_encrypt_EncryptHelper_stringFromJNI
+--- build comment ---
+String dump of section '.comment':
+  [     1]  Android (12027248, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+  [    9e]  Android (12027248, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+  [   155]  Linker: LLD 18.0.1
+
+===== libface_detector_v2_jni.so =====
+--- exported JNI symbols (Java_*) ---
+0010704d T Java_com_google_android_gms_vision_face_FaceDetectorV2Jni_closeDetectorJni@@VERS_1.0
+001067e5 T Java_com_google_android_gms_vision_face_FaceDetectorV2Jni_detectFacesImageByteArrayJni@@VERS_1.0
+00106dbd T Java_com_google_android_gms_vision_face_FaceDetectorV2Jni_detectFacesImageByteArrayMultiPlanesJni@@VERS_1.0
+001065ad T Java_com_google_android_gms_vision_face_FaceDetectorV2Jni_detectFacesImageByteBufferJni@@VERS_1.0
+00106b11 T Java_com_google_android_gms_vision_face_FaceDetectorV2Jni_detectFacesImageByteBufferMultiPlanesJni@@VERS_1.0
+00105ef9 T Java_com_google_android_gms_vision_face_FaceDetectorV2Jni_initDetectorJni@@VERS_1.0
+--- build comment ---
+
+===== libijkffmpeg.so =====
+--- exported JNI symbols (Java_*) ---
+--- build comment ---
+String dump of section '.comment':
+  [     1]  GCC: (GNU) 4.9.x 20150123 (prerelease)
+
+===== libijkplayer.so =====
+--- exported JNI symbols (Java_*) ---
+0002326d T JNI_OnLoad
+--- build comment ---
+String dump of section '.comment':
+  [     1]  GCC: (GNU) 4.9.x 20150123 (prerelease)
+  [    28]  Android clang version 3.8.256229  (based on LLVM 3.8.256229)
+
+===== libijksdl.so =====
+--- exported JNI symbols (Java_*) ---
+00013091 T JNI_OnLoad
+00015095 T SDL_AMediaCodecJava_createByCodecName
+00014b49 T SDL_AMediaCodecJava_dequeueInputBuffer
+00014819 T SDL_AMediaCodecJava_dequeueOutputBuffer
+00014e81 T SDL_AMediaCodecJava_getObject
+00014ac5 T SDL_AMediaCodecJava_getOutputFormat
+00014811 T SDL_AMediaCodecJava_isInputBuffersValid
+00014bf1 T SDL_AMediaCodecJava_queueInputBuffer
+00014c85 T SDL_AMediaCodecJava_releaseOutputBuffer
+00015d05 T SDL_AMediaFormatJava_createVideoFormat
+00015c01 T SDL_AMediaFormatJava_getObject
+00015c11 T SDL_AMediaFormatJava_init
+--- build comment ---
+String dump of section '.comment':
+  [     1]  GCC: (GNU) 4.9.x 20150123 (prerelease)
+
+===== libimage_processing_util_jni.so =====
+--- exported JNI symbols (Java_*) ---
+00004e6d T Java_androidx_camera_core_ImageProcessingUtil_nativeConvertAndroid420ToABGR@@VERS_1.0
+000050b9 T Java_androidx_camera_core_ImageProcessingUtil_nativeConvertAndroid420ToBitmap@@VERS_1.0
+00004b9d T Java_androidx_camera_core_ImageProcessingUtil_nativeCopyBetweenByteBufferAndBitmap@@VERS_1.0
+00005567 T Java_androidx_camera_core_ImageProcessingUtil_nativeGetYUVImageVUOff@@VERS_1.0
+0000558b T Java_androidx_camera_core_ImageProcessingUtil_nativeNewDirectByteBuffer@@VERS_1.0
+0000517d T Java_androidx_camera_core_ImageProcessingUtil_nativeRotateYUV@@VERS_1.0
+00004c31 T Java_androidx_camera_core_ImageProcessingUtil_nativeShiftPixel@@VERS_1.0
+00004d6d T Java_androidx_camera_core_ImageProcessingUtil_nativeWriteJpegToSurface@@VERS_1.0
+--- build comment ---
+String dump of section '.comment':
+  [     1]  Android (12027248, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+  [    b8]  Linker: LLD 18.0.1
+
+===== libjnidispatch.so =====
+--- exported JNI symbols (Java_*) ---
+0000a254 T JNI_OnLoad
+0000a134 T Java_com_sun_jna_Native__1getDirectBufferPointer
+00008c3c T Java_com_sun_jna_Native__1getPointer
+00008774 T Java_com_sun_jna_Native_close
+00008614 T Java_com_sun_jna_Native_createNativeCallback
+0000c344 T Java_com_sun_jna_Native_ffi_1call
+0000c570 T Java_com_sun_jna_Native_ffi_1free_1closure
+0000c368 T Java_com_sun_jna_Native_ffi_1prep_1cif
+0000c3e0 T Java_com_sun_jna_Native_ffi_1prep_1closure
+000087e0 T Java_com_sun_jna_Native_findSymbol
+00009060 T Java_com_sun_jna_Native_free
+00008658 T Java_com_sun_jna_Native_freeNativeCallback
+0000a228 T Java_com_sun_jna_Native_getAPIChecksum
+00008bec T Java_com_sun_jna_Native_getByte
+00008c10 T Java_com_sun_jna_Native_getChar
+00008c64 T Java_com_sun_jna_Native_getDirectByteBuffer__Lcom_sun_jna_Pointer_2JJJ
+00008c90 T Java_com_sun_jna_Native_getDouble
+00008cc8 T Java_com_sun_jna_Native_getFloat
+00008cf4 T Java_com_sun_jna_Native_getInt
+0000a1e8 T Java_com_sun_jna_Native_getLastError
+--- build comment ---
+String dump of section '.comment':
+  [     1]  GCC: (GNU) 4.9.x 20150123 (prerelease)
+
+===== libpl_droidsonroids_gif.so =====
+--- exported JNI symbols (Java_*) ---
+00005b45 T JNI_OnLoad
+0000632d T Java_pl_droidsonroids_gif_GifInfoHandle_bindSurface
+00004cc1 T Java_pl_droidsonroids_gif_GifInfoHandle_createTempNativeFileDescriptor
+00004c2d T Java_pl_droidsonroids_gif_GifInfoHandle_extractNativeFileDescriptor
+00003e45 T Java_pl_droidsonroids_gif_GifInfoHandle_free
+00005d03 T Java_pl_droidsonroids_gif_GifInfoHandle_getAllocationByteCount
+00005c09 T Java_pl_droidsonroids_gif_GifInfoHandle_getComment
+00005db5 T Java_pl_droidsonroids_gif_GifInfoHandle_getCurrentFrameIndex
+00005dab T Java_pl_droidsonroids_gif_GifInfoHandle_getCurrentLoop
+00005c77 T Java_pl_droidsonroids_gif_GifInfoHandle_getCurrentPosition
+00005c3f T Java_pl_droidsonroids_gif_GifInfoHandle_getDuration
+00005fb9 T Java_pl_droidsonroids_gif_GifInfoHandle_getFrameDuration
+00005feb T Java_pl_droidsonroids_gif_GifInfoHandle_getHeight
+00005c2d T Java_pl_droidsonroids_gif_GifInfoHandle_getLoopCount
+00005cd5 T Java_pl_droidsonroids_gif_GifInfoHandle_getMetadataByteCount
+00005d9f T Java_pl_droidsonroids_gif_GifInfoHandle_getNativeErrorCode
+00005ff7 T Java_pl_droidsonroids_gif_GifInfoHandle_getNumberOfFrames
+00005dc1 T Java_pl_droidsonroids_gif_GifInfoHandle_getSavedState
+00005c65 T Java_pl_droidsonroids_gif_GifInfoHandle_getSourceLength
+00005fdf T Java_pl_droidsonroids_gif_GifInfoHandle_getWidth
+--- build comment ---
+String dump of section '.comment':
+  [     1]  Android (5220042 based on r346389c) clang version 8.0.7 (https://android.googlesource.com/toolchain/clang b55f2d4ebfd35bf643d27dbca1bb228957008617) (https://android.googlesource.com/toolchain/llvm 3c393fe7a7e13b0fba4ac75a01aa683d7a5b11cd) (based on LLVM 8.0.7svn)
+  [   109]  GCC: (GNU) 4.9.x 20150123 (prerelease)
+
+===== libprotect.so =====
+--- exported JNI symbols (Java_*) ---
+0004e6e5 T Java_io_adjoe_protection_DeviceUtils_drmInfo
+00057fd1 T Java_io_adjoe_protection_DeviceUtils_isEmulator
+0004e2ad T Java_io_adjoe_protection_DeviceUtils_registerToken
+0004e759 T Java_io_adjoe_protection_DeviceUtils_socName
+--- build comment ---
+String dump of section '.comment':
+  [     1]  Android (12285214, +pgo, +bolt, +lto, +mlgo, based on r522817b) clang version 18.0.2 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+  [    b9]  Linker: LLD 18.0.2
+
+===== libsqlcipher.so =====
+--- exported JNI symbols (Java_*) ---
+0012ca29 T JNI_OnLoad
+--- build comment ---
+String dump of section '.comment':
+  [     0]  Linker: LLD 14.0.7
+  [    13]  Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6)
+  [    b1]  Android (7284624, based on r416183b) clang version 12.0.5 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+
+===== libsud.so =====
+--- exported JNI symbols (Java_*) ---
+0054cae5 T JNI_OnLoad
+0059b7a7 T Java_tech_sud_runtime_component_websocket_WebSocket_onbinarymessage
+0059b83f T Java_tech_sud_runtime_component_websocket_WebSocket_onclose
+0059b877 T Java_tech_sud_runtime_component_websocket_WebSocket_onerror
+0059b775 T Java_tech_sud_runtime_component_websocket_WebSocket_onopen
+0059b77f T Java_tech_sud_runtime_component_websocket_WebSocket_ontextmessage
+0059b999 T Java_tech_sud_runtime_core_JNIShell_call
+0059b89f T Java_tech_sud_runtime_core_JNIShell_create
+0059b8df T Java_tech_sud_runtime_core_JNIShell_destroy
+0059bb45 T Java_tech_sud_runtime_core_JNIShell_deviceIs64Bit
+0059bbab T Java_tech_sud_runtime_core_JNIShell_gDestroy
+0059bb65 T Java_tech_sud_runtime_core_JNIShell_gInitOrResize
+0059bb97 T Java_tech_sud_runtime_core_JNIShell_gPause
+0059bb85 T Java_tech_sud_runtime_core_JNIShell_gRender
+0059bba1 T Java_tech_sud_runtime_core_JNIShell_gResume
+0059bbc5 T Java_tech_sud_runtime_core_JNIShell_gTextBitmap
+0059ba01 T Java_tech_sud_runtime_core_JNIShell_onTouch
+0059bb43 T Java_tech_sud_runtime_core_JNIShell_profileEnd
+0059bb3d T Java_tech_sud_runtime_core_JNIShell_profileStart
+0059baf7 T Java_tech_sud_runtime_core_JNIShell_setJNIContext
+--- build comment ---
+String dump of section '.comment':
+  [     0]  Android (13324770, +pgo, +bolt, +lto, +mlgo, based on r530567d) clang version 19.0.0 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)
+  [    b8]  Linker: LLD 19.0.0
+  [    cc]  Android (13324770, +pgo, -bolt, +lto, -mlgo, based on r530567d) clang version 19.0.0 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)
+
+===== libsurface_util_jni.so =====
+--- exported JNI symbols (Java_*) ---
+00000595 T Java_androidx_camera_core_impl_utils_SurfaceUtil_nativeGetSurfaceInfo@@VERS_1.0
+--- build comment ---
+String dump of section '.comment':
+  [     1]  Android (12027248, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+  [    b8]  Linker: LLD 18.0.1
+
+===== libuniffi_yttrium.so =====
+--- exported JNI symbols (Java_*) ---
+0016558d T Java_com_yttrium_YttriumKt_initializeTls
+--- build comment ---
+

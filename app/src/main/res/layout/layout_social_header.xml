@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff121722" android:id="@id/tv_attention_title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="@string/popular_posts" android:layout_marginStart="5.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_skeleton1" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:paddingHorizontal="5.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_skeleton2" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:paddingHorizontal="5.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_skeleton3" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:paddingHorizontal="5.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff121722" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_empty_attention" android:paddingTop="34.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/wallet_record_empty" app:drawableTopCompat="@mipmap/ic_record_empty" />
+</LinearLayout>

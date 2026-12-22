@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d novas notificações</item>
+        <item quantity="one">%d nova notificação</item>
+    </plurals>
+    <plurals name="title_ongoing_task">
+        <item quantity="one">%s tarefa em andamento</item>
+        <item quantity="many">%s tarefas em andamento</item>
+    </plurals>
+</resources>

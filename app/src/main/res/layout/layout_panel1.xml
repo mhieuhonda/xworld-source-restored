@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="52.0dip" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="bottom" android:background="@drawable/bg_home_n" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+    <ImageView android:id="@id/iv_panel1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@android:string/untitled" />
+</FrameLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_publish_status" android:paddingLeft="10.0dip" android:paddingTop="8.0dip" android:paddingRight="10.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="9.0dip" android:layout_marginBottom="14.0dip">
+        <FrameLayout android:layout_width="34.0dip" android:layout_height="34.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/sdv_cover" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_progress" android:background="@drawable/bg_publish_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:id="@id/cancel" android:background="@drawable/bg_publish_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@mipmap/ic_publish_status_cancel" android:scaleType="centerInside" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/publishling" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip">
+                <TextView android:textSize="15.0sp" android:textColor="#ff151515" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/create_post_publishing" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/success" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+                <TextView android:textSize="15.0sp" android:textColor="#ff151515" android:layout_gravity="center_vertical" android:id="@id/tv_success_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/create_post_publish_success" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/failure" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="15.0sp" android:textColor="#ff151515" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/create_post_publish_failure" />
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatButton android:textSize="12.0sp" android:textColor="@color/white" android:layout_gravity="right" android:id="@id/retry" android:background="@drawable/bg_reply_submit" android:layout_width="68.0dip" android:layout_height="28.0dip" android:text="@string/create_post_publish_failure_retry" android:textAllCaps="false" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</merge>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="title_ongoing_task">
+        <item quantity="one">%s текущая задача</item>
+        <item quantity="few">%s текущие задачи</item>
+        <item quantity="many">%s текущих задач</item>
+    </plurals>
+</resources>

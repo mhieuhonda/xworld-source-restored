@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_layout" android:background="@android:color/white" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <androidx.appcompat.widget.Toolbar android:gravity="center_vertical" android:id="@id/toolbar" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:contentInsetStartWithNavigation="0.0dip" app:contentInsetStartWithNavigation="0.0dip" app:popupTheme="@style/AppTheme.PopupOverlay" app:titleTextAppearance="@style/ToolBarTextAppearance">
+            <FrameLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="12.0sp" android:textColor="#ff239e66" android:gravity="center_vertical" android:layout_gravity="left|center" android:id="@id/risk" android:background="@drawable/bg_dapp_network" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginRight="18.0dip" android:drawablePadding="4.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center" android:id="@id/network" android:background="@drawable/bg_dapp_network" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginRight="18.0dip">
+                    <ImageView android:id="@id/network_logo" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff121722" android:id="@id/network_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@mipmap/ic_dapp_network_arrow" android:drawablePadding="4.0dip" />
+                </LinearLayout>
+            </FrameLayout>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/browser_content" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <FrameLayout android:id="@id/fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ProgressBar android:layout_gravity="top" android:id="@id/progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="3.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/webview_progress" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <ProgressBar android:layout_gravity="center" android:id="@id/circle_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bottom" android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@id/back" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_browser_back" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="2.0" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@id/forward" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_browser_forward" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="2.0" />
+            <androidx.appcompat.widget.AppCompatImageButton android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_browser_tabs" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="2.0" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@id/refresh" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_browser_refresh" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+        </LinearLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

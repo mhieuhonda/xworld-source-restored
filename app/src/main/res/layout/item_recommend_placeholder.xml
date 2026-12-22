@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_logo" android:background="@drawable/ic_placeholder_collection_image" android:layout_width="84.0dip" android:layout_height="84.0dip" android:scaleType="centerCrop" android:contentDescription="@android:string/untitled" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff121722" android:ellipsize="end" android:id="@id/tv_title" android:background="@drawable/ic_placeholder_text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" app:layout_constraintLeft_toLeftOf="@id/iv_logo" app:layout_constraintRight_toRightOf="@id/iv_logo" app:layout_constraintTop_toBottomOf="@id/iv_logo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

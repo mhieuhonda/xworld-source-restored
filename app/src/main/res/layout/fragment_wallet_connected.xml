@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_step_permission_dialog" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff121722" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="18.0dip" />
+    <TextView android:textSize="11.0sp" android:textColor="#ff848484" android:id="@id/tv_url" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="18.0dip" android:lineSpacingExtra="2.0dip" />
+    <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="18.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="14.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wc_session_network" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center" android:id="@id/network" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginRight="18.0dip">
+            <ImageView android:id="@id/network_logo" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff121722" android:id="@id/network_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="18.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/wc_session_state" android:layout_weight="1.0" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff239e66" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wc_session_connected" android:drawableLeft="@mipmap/ic_wc_connected" android:drawablePadding="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="42.0dip">
+        <androidx.appcompat.widget.AppCompatButton android:textSize="16.0sp" android:textColor="@android:color/white" android:id="@id/btn_disconnect" android:background="@drawable/bg_wallet_create" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="32.0dip" android:text="@string/wc_disconnect" android:layout_weight="1.0" android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

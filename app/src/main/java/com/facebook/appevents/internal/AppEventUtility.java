@@ -1,0 +1,148 @@
+package com.facebook.appevents.internal;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.os.Build;
+import android.os.Looper;
+import android.view.View;
+import android.view.Window;
+import com.facebook.FacebookSdk;
+import com.facebook.internal.Utility;
+import com.facebook.internal.instrument.crashshield.CrashShieldHandler;
+import java.text.NumberFormat;
+import java.text.ParseException;
+import java.util.Arrays;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.StringCompanionObject;
+import kotlin.text.e0;
+import kotlin.text.z;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0006\n\u0002\b\u0002\bÆ\u0002\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002J\b\u0010\b\u001a\u00020\tH\u0007J\b\u0010\n\u001a\u00020\tH\u0007J\u0010\u0010\u000b\u001a\u00020\u00042\u0006\u0010\f\u001a\u00020\rH\u0007J\b\u0010\u000e\u001a\u00020\u0004H\u0007J\u0014\u0010\u000f\u001a\u0004\u0018\u00010\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0012H\u0007J\b\u0010\u0013\u001a\u00020\u0006H\u0007J\u0012\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0004H\u0007R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\u0005\u001a\u00020\u00068CX\u0082\u0004¢\u0006\u0006\u001a\u0004\b\u0005\u0010\u0007¨\u0006\u0017"}, d2 = {"Lcom/facebook/appevents/internal/AppEventUtility;", "", "()V", "PRICE_REGEX", "", "isMainThread", "", "()Z", "assertIsMainThread", "", "assertIsNotMainThread", "bytesToHex", "bytes", "", "getAppVersion", "getRootView", "Landroid/view/View;", "activity", "Landroid/app/Activity;", "isEmulator", "normalizePrice", "", "value", "facebook-core_release"}, k = 1, mv = {1, 5, 1}, xi = 48)
+public final class AppEventUtility {
+
+    @NotNull
+    public static final AppEventUtility INSTANCE = new AppEventUtility();
+
+    @NotNull
+    private static final String PRICE_REGEX = "[-+]*\\d+([.,]\\d+)*([.,]\\d+)?";
+
+    private AppEventUtility() {
+    }
+
+    public static final void assertIsMainThread() {
+    }
+
+    public static final void assertIsNotMainThread() {
+    }
+
+    @NotNull
+    public static final String bytesToHex(@NotNull byte[] bytes) {
+        Intrinsics.checkNotNullParameter(bytes, "bytes");
+        StringBuffer stringBuffer = new StringBuffer();
+        int length = bytes.length;
+        int i10 = 0;
+        while (i10 < length) {
+            byte b10 = bytes[i10];
+            i10++;
+            StringCompanionObject stringCompanionObject = StringCompanionObject.INSTANCE;
+            String str = String.format("%02x", Arrays.copyOf(new Object[]{Byte.valueOf(b10)}, 1));
+            Intrinsics.checkNotNullExpressionValue(str, "java.lang.String.format(format, *args)");
+            stringBuffer.append(str);
+        }
+        String string = stringBuffer.toString();
+        Intrinsics.checkNotNullExpressionValue(string, "sb.toString()");
+        return string;
+    }
+
+    @NotNull
+    public static final String getAppVersion() {
+        Context applicationContext = FacebookSdk.getApplicationContext();
+        try {
+            String str = applicationContext.getPackageManager().getPackageInfo(applicationContext.getPackageName(), 0).versionName;
+            Intrinsics.checkNotNullExpressionValue(str, "{\n      val packageInfo = context.packageManager.getPackageInfo(context.packageName, 0)\n      packageInfo.versionName\n    }");
+            return str;
+        } catch (PackageManager.NameNotFoundException unused) {
+            return "";
+        }
+    }
+
+    public static final View getRootView(Activity activity) {
+        if (CrashShieldHandler.isObjectCrashing(AppEventUtility.class) || activity == null) {
+            return null;
+        }
+        try {
+            Window window = activity.getWindow();
+            if (window == null) {
+                return null;
+            }
+            return window.getDecorView().getRootView();
+        } catch (Exception unused) {
+            return null;
+        } catch (Throwable th2) {
+            CrashShieldHandler.handleThrowable(th2, AppEventUtility.class);
+            return null;
+        }
+    }
+
+    public static final boolean isEmulator() {
+        String FINGERPRINT = Build.FINGERPRINT;
+        Intrinsics.checkNotNullExpressionValue(FINGERPRINT, "FINGERPRINT");
+        if (z.startsWith$default(FINGERPRINT, "generic", false, 2, null)) {
+            return true;
+        }
+        Intrinsics.checkNotNullExpressionValue(FINGERPRINT, "FINGERPRINT");
+        if (z.startsWith$default(FINGERPRINT, "unknown", false, 2, null)) {
+            return true;
+        }
+        String MODEL = Build.MODEL;
+        Intrinsics.checkNotNullExpressionValue(MODEL, "MODEL");
+        if (e0.contains$default((CharSequence) MODEL, (CharSequence) "google_sdk", false, 2, (Object) null)) {
+            return true;
+        }
+        Intrinsics.checkNotNullExpressionValue(MODEL, "MODEL");
+        if (e0.contains$default((CharSequence) MODEL, (CharSequence) "Emulator", false, 2, (Object) null)) {
+            return true;
+        }
+        Intrinsics.checkNotNullExpressionValue(MODEL, "MODEL");
+        if (e0.contains$default((CharSequence) MODEL, (CharSequence) "Android SDK built for x86", false, 2, (Object) null)) {
+            return true;
+        }
+        String MANUFACTURER = Build.MANUFACTURER;
+        Intrinsics.checkNotNullExpressionValue(MANUFACTURER, "MANUFACTURER");
+        if (e0.contains$default((CharSequence) MANUFACTURER, (CharSequence) "Genymotion", false, 2, (Object) null)) {
+            return true;
+        }
+        String BRAND = Build.BRAND;
+        Intrinsics.checkNotNullExpressionValue(BRAND, "BRAND");
+        if (z.startsWith$default(BRAND, "generic", false, 2, null)) {
+            String DEVICE = Build.DEVICE;
+            Intrinsics.checkNotNullExpressionValue(DEVICE, "DEVICE");
+            if (z.startsWith$default(DEVICE, "generic", false, 2, null)) {
+                return true;
+            }
+        }
+        return Intrinsics.areEqual("google_sdk", Build.PRODUCT);
+    }
+
+    private static final boolean isMainThread() {
+        return Intrinsics.areEqual(Looper.myLooper(), Looper.getMainLooper());
+    }
+
+    public static final double normalizePrice(String value) {
+        try {
+            Matcher matcher = Pattern.compile(PRICE_REGEX, 8).matcher(value);
+            if (!matcher.find()) {
+                return androidx.camera.video.b.AUDIO_AMPLITUDE_NONE;
+            }
+            return NumberFormat.getNumberInstance(Utility.getCurrentLocale()).parse(matcher.group(0)).doubleValue();
+        } catch (ParseException unused) {
+            return androidx.camera.video.b.AUDIO_AMPLITUDE_NONE;
+        }
+    }
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_step_permission_dialog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dip">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff1b283c" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_transaction_title" />
+            <ImageView android:gravity="center" android:layout_gravity="right|center" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.0dip" android:src="@mipmap/ic_token_networks_close" />
+        </FrameLayout>
+        <View android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="14.0dip" />
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/networks" android:paddingLeft="18.0dip" android:paddingRight="18.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_transcation_risk" />
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ff239e66" android:layout_gravity="right" android:id="@id/risk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:drawablePadding="4.0dip" />
+                    </FrameLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_transcation_tips" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ff239e66" android:gravity="right" android:id="@id/tips" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_transcation_from" />
+                    <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_weight="1.0">
+                        <ImageView android:id="@id/favicon" android:layout_width="14.0dip" android:layout_height="14.0dip" />
+                        <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:gravity="right" android:id="@id/dappurl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_transcation_content" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff848484" android:ellipsize="end" android:gravity="right" android:id="@id/payload" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:maxLines="1" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/expand" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_sign_payload_expand" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="42.0dip" android:layout_marginBottom="36.0dip">
+                    <androidx.appcompat.widget.AppCompatButton android:textSize="16.0sp" android:textColor="#ff121722" android:id="@id/reject" android:background="@drawable/btn_sign_reject" android:layout_width="0.0dip" android:layout_height="48.0dip" android:text="@string/sign_transcation_reject" android:layout_weight="1.0" android:textAllCaps="false" />
+                    <androidx.appcompat.widget.AppCompatButton android:textSize="16.0sp" android:textColor="#ffffffff" android:id="@id/sign" android:background="@drawable/btn_sign_confirm" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_marginLeft="11.0dip" android:text="@string/sign_transcation_sign" android:layout_weight="1.0" android:textAllCaps="false" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

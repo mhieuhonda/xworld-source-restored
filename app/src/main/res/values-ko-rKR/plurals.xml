@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="title_ongoing_task">
+        <item quantity="other">%s개의 진행 중인 임무</item>
+    </plurals>
+</resources>

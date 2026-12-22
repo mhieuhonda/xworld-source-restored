@@ -1,0 +1,64 @@
+// XWorld-restored: Tái cấu trúc từ XAPK build v3.2.042 (versionCode 143)
+// Tự động sinh từ manifest: package, versionCode, minSdk 23, targetSdk 36
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.xworld.free.welfare.game.app.io'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.xworld.free.welfare.game.app.io'
+        minSdk 23
+        targetSdk 36
+        versionCode 143
+        versionName '3.2.042'
+        multiDexEnabled true    // 8 dex files trong bản build gốc
+        ndk {
+            abiFilters 'armeabi-v7a'   // build gốc chỉ ship ABI này
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true   // build gốc đã R8/proguard (META-INF có proguard maps)
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // Build gốc dùng split ABI + density (XAPK với config.armeabi_v7a / config.mdpi)
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'armeabi-v7a'
+            universalApk false
+        }
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging false   // extractNativeLibs=false trong manifest
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    // Kích thước thiết kế design_width/height từ meta-data: 375x812 (AutoSize)
+    // Đã cấu hình qua AndroidManifest meta-data của me.jessyan.autosize
+}
+
+dependencies {
+    // Khôi phục mã nguồn dạng source-decompiled: không dùng data-binding codegen
+    // Các thư viện dưới đây suy ra từ META-INF phiên bản + classes trong dex
+    // Danh sách đầy đủ với version chính xác: xem docs/RECOVERY_REPORT.md
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/sdv_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="6.0dip" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="center" android:id="@id/video_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_video_play" />
+    <ImageView android:layout_gravity="right" android:id="@id/iv_del" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_selected_img_del" android:scaleType="centerInside" />
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="left|top" android:id="@id/gif_indicator" android:background="#a3000000" android:layout_width="29.0dip" android:layout_height="19.0dip" android:layout_marginLeft="6.0dip" android:layout_marginTop="6.0dip" android:text="GIF" />
+    <pro.xworld.app.widget.CustomProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

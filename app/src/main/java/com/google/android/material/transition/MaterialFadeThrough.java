@@ -1,0 +1,81 @@
+package com.google.android.material.transition;
+
+import android.animation.Animator;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.annotation.NonNull;
+import androidx.transition.u;
+import com.google.android.material.R;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class MaterialFadeThrough extends MaterialVisibility<FadeThroughProvider> {
+    private static final float DEFAULT_START_SCALE = 0.92f;
+    private static final int DEFAULT_THEMED_DURATION_ATTR = R.attr.motionDurationLong1;
+    private static final int DEFAULT_THEMED_EASING_ATTR = R.attr.motionEasingEmphasizedInterpolator;
+
+    public MaterialFadeThrough() {
+        super(createPrimaryAnimatorProvider(), createSecondaryAnimatorProvider());
+    }
+
+    private static FadeThroughProvider createPrimaryAnimatorProvider() {
+        return new FadeThroughProvider();
+    }
+
+    private static VisibilityAnimatorProvider createSecondaryAnimatorProvider() {
+        ScaleProvider scaleProvider = new ScaleProvider();
+        scaleProvider.setScaleOnDisappear(false);
+        scaleProvider.setIncomingStartScale(DEFAULT_START_SCALE);
+        return scaleProvider;
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ void addAdditionalAnimatorProvider(@NonNull VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        super.addAdditionalAnimatorProvider(visibilityAnimatorProvider);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ void clearAdditionalAnimatorProvider() {
+        super.clearAdditionalAnimatorProvider();
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public int getDurationThemeAttrResId(boolean z10) {
+        return DEFAULT_THEMED_DURATION_ATTR;
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public int getEasingThemeAttrResId(boolean z10) {
+        return DEFAULT_THEMED_EASING_ATTR;
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    @NonNull
+    public /* bridge */ /* synthetic */ VisibilityAnimatorProvider getPrimaryAnimatorProvider() {
+        return super.getPrimaryAnimatorProvider();
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ VisibilityAnimatorProvider getSecondaryAnimatorProvider() {
+        return super.getSecondaryAnimatorProvider();
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility, androidx.transition.p0
+    public /* bridge */ /* synthetic */ Animator onAppear(ViewGroup viewGroup, View view, u uVar, u uVar2) {
+        return super.onAppear(viewGroup, view, uVar, uVar2);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility, androidx.transition.p0
+    public /* bridge */ /* synthetic */ Animator onDisappear(ViewGroup viewGroup, View view, u uVar, u uVar2) {
+        return super.onDisappear(viewGroup, view, uVar, uVar2);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ boolean removeAdditionalAnimatorProvider(@NonNull VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        return super.removeAdditionalAnimatorProvider(visibilityAnimatorProvider);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ void setSecondaryAnimatorProvider(VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        super.setSecondaryAnimatorProvider(visibilityAnimatorProvider);
+    }
+}

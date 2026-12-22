@@ -1,0 +1,2 @@
+rootProject.name = 'XWorld'
+include ':app'
