@@ -37,7 +37,7 @@ jobs:
       - name: Ky APK (keystore test noi bo)
         run: |
           keytool -genkeypair -keystore xw-test.keystore -storepass xworld123 -keypass xworld123 \
-            -alias xw -dname "CN=XWorld Test,O=XWorld,C=VN" -validity 10000 -storetype PKCS12
+            -alias xw -keyalg RSA -keysize 2048 -dname "CN=XWorld Test,O=XWorld,C=VN" -validity 10000 -storetype PKCS12
           APK=$(ls host/build/outputs/apk/release/*.apk | head -n 1)
           cp "$APK" XWorld-New-v0.1.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign --ks xw-test.keystore \
