@@ -14,19 +14,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Cài JDK 17
+      - name: Cai JDK 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: Chấp nhận license Android SDK
-        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+      - name: Chuan bi Android SDK
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" > /dev/null
 
-      - name: Cài platform + build-tools
-        run: "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" > /dev/null
-
-      - name: Cài Gradle 8.13
+      - name: Cai Gradle 8.13
         run: |
           curl -sSLo /tmp/gradle.zip https://services.gradle.org/distributions/gradle-8.13-bin.zip
           unzip -q /tmp/gradle.zip -d /tmp
@@ -35,7 +34,7 @@ jobs:
       - name: Build APK
         run: gradle :host:assembleRelease --no-daemon --stacktrace
 
-      - name: Ký APK (keystore test nội bộ)
+      - name: Ky APK (keystore test noi bo)
         run: |
           keytool -genkeypair -keystore xw-test.keystore -storepass xworld123 -keypass xworld123 \
             -alias xw -dname "CN=XWorld Test,O=XWorld,C=VN" -validity 10000 -storetype PKCS12
@@ -45,8 +44,14 @@ jobs:
             --ks-pass pass:xworld123 --key-pass pass:xworld123 XWorld-New-v0.1.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify XWorld-New-v0.1.apk
 
-      - name: Đính kèm APK vào bản phát hành
-        if: startsWith(github.ref, 'refs/tags/')
+      - name: Dinh kem APK vao ban phat hanh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$GITHUB_REF_NAME" XWorld-New-v0.1.apk --clobber
+        run: |
+          TAG=$(gh release list --json tagName,isLatest -q '.[] | select(.isLatest) | .tagName' | head -n 1)
+          echo "Latest release: $TAG"
+          if [ -n "$TAG" ]; then
+            gh release upload "$TAG" XWorld-New-v0.1.apk --clobber
+          else
+            echo "Khong co release, bo qua upload"
+          fi
