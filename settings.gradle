@@ -1,2 +1,13 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
 rootProject.name = 'XWorld'
-include ':app'
+
+// ':app' giu lai source jadx khoi phuc (tham chieu; chua build duoc do mat class goc khi decompile).
+// Ban build chay di qua ':host' — tai dung toan bo assets H5 goc cua app.
+include ':host'
