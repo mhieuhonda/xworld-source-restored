@@ -6,6 +6,14 @@ pluginManagement {
     }
 }
 
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
 rootProject.name = 'XWorld'
 
 // ':app' giu lai source jadx khoi phuc (tham chieu; chua build duoc do mat class goc khi decompile).
