@@ -8,8 +8,8 @@ android {
         applicationId 'com.xworld.free.welfare.game.app.io'
         minSdk 23
         targetSdk 35
-        versionCode 144
-        versionName '0.1.0'
+        versionCode 145
+        versionName '0.1.1'
         setProperty('archivesBaseName', 'XWorld-New-v0.1')
     }
 

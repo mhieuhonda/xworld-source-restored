@@ -22,6 +22,7 @@ import android.widget.LinearLayout;
 import android.widget.SeekBar;
 import android.widget.TextView;
 import android.widget.Toast;
+import android.widget.ScrollView;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -35,6 +36,7 @@ public class MainActivity extends Activity {
 
     private WebView web;
     private AutoCrashX auto;
+    private BuildHelper build;
     private final List<FrameLayout> popupFrames = new ArrayList<>();
     private GestureDetector detector;
 
@@ -89,10 +91,16 @@ public class MainActivity extends Activity {
         web = buildWebView();
         auto = new AutoCrashX(this, web);
         web.addJavascriptInterface(auto, "XWTest");
+        build = new BuildHelper(this);
         setContentView(web);
         if (savedInstanceState == null) {
             web.loadUrl(HOME_URL);
         }
+    }
+
+    /** WebView chinh de BuildHelper doc session dang nhap. */
+    public WebView getWebView() {
+        return web;
     }
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -193,6 +201,82 @@ public class MainActivity extends Activity {
         int pad = (int) (16 * getResources().getDisplayMetrics().density);
         root.setPadding(pad, pad, pad, pad);
 
+        // ===== tab nhanh: chon nhanh cac luot Build Helper =====
+        TextView buildTitle = new TextView(this);
+        buildTitle.setText("▶ Build Helper — tự động cho nhân viên (không cần thao tác gì):");
+        buildTitle.setPadding(0, pad, 0, pad / 2);
+        buildTitle.setTypeface(Typeface.DEFAULT_BOLD);
+        root.addView(buildTitle);
+
+        final String[][] flows = {
+                {"daily_checkin", "Check-in hàng ngày"},
+                {"daily_missions", "Nhận thưởng nhiệm vụ hằng ngày"},
+                {"newbie_step", "Chạy hết nhiệm vụ newbie (tự next)"},
+                {"newbie_missions", "Nhận thưởng newbie mission"},
+                {"daily_duration", "Nhận thời gian online hằng ngày"},
+                {"cpl_claim", "Claim nhiệm vụ offer CPL"},
+                {"lucky_receive", "Nhận lucky drop đang chờ"},
+                {"pet_vigor", "Hồi sinh lực pet"},
+                {"pet_luckydrop", "Nhận lucky drop pet"},
+        };
+        LinearLayout flowBox = new LinearLayout(this);
+        flowBox.setOrientation(LinearLayout.VERTICAL);
+        final List<CheckBox> flowChecks = new ArrayList<>();
+        for (String[] flow : flows) {
+            CheckBox cb = new CheckBox(this);
+            cb.setText(flow[1]);
+            cb.setTag(flow[0]);
+            cb.setChecked("daily_checkin".equals(flow[0]) || "daily_missions".equals(flow[0])
+                    || "daily_duration".equals(flow[0]) || "lucky_receive".equals(flow[0]));
+            flowChecks.add(cb);
+            flowBox.addView(cb);
+        }
+        root.addView(flowBox);
+
+        Button runAll = new Button(this);
+        runAll.setText("Chạy tất cả luồng đã chọn");
+        runAll.setOnClickListener(v -> {
+            List<String> sel = new ArrayList<>();
+            for (CheckBox cb : flowChecks) {
+                if (cb.isChecked()) {
+                    sel.add((String) cb.getTag());
+                }
+            }
+            if (sel.isEmpty()) {
+                Toast.makeText(this, "Chưa chọn luồng nào", Toast.LENGTH_SHORT).show();
+                return;
+            }
+            Toast.makeText(this, "Đang chạy " + sel.size() + " luồng Build Helper...", Toast.LENGTH_SHORT).show();
+            build.captureSessionAndRun(sel.toArray(new String[0]));
+        });
+        root.addView(runAll);
+
+        Button runOneKey = new Button(this);
+        runOneKey.setText("🚀 ONE-KEY: chạy toàn bộ (9 luồng)");
+        runOneKey.setOnClickListener(v -> {
+            List<String> all = new ArrayList<>();
+            for (String[] flow : flows) {
+                all.add(flow[0]);
+            }
+            Toast.makeText(this, "ONE-KEY: chạy toàn bộ automation...", Toast.LENGTH_SHORT).show();
+            build.captureSessionAndRun(all.toArray(new String[0]));
+        });
+        root.addView(runOneKey);
+
+        TextView buildLog = new TextView(this);
+        buildLog.setTypeface(Typeface.MONOSPACE);
+        buildLog.setTextSize(10);
+        buildLog.setText(build.getLogText());
+        build.setListener(line -> runOnUiThread(() -> buildLog.setText(line)));
+        root.addView(buildLog, new LinearLayout.LayoutParams(-1, -2));
+
+        // ===== tro ly CrashX =====
+        TextView cxTitle = new TextView(this);
+        cxTitle.setText("▶ Trợ lý CrashX:");
+        cxTitle.setPadding(0, pad, 0, pad / 2);
+        cxTitle.setTypeface(Typeface.DEFAULT_BOLD);
+        root.addView(cxTitle);
+
         CheckBox autoCheck = new CheckBox(this);
         autoCheck.setText("Trợ lý CrashX tự động");
         autoCheck.setChecked(auto.isEnabled());
@@ -258,10 +342,16 @@ public class MainActivity extends Activity {
 
         autoCheck.setOnCheckedChangeListener((buttonView, isChecked) -> auto.setEnabled(isChecked));
 
+        ScrollView scroll = new ScrollView(this);
+        scroll.addView(root);
+
         new AlertDialog.Builder(this)
                 .setTitle("XWorld — công cụ test nội bộ")
-                .setView(root)
-                .setPositiveButton("Đóng", (dialog, which) -> auto.setLogView(null))
+                .setView(scroll)
+                .setPositiveButton("Đóng", (dialog, which) -> {
+                    auto.setLogView(null);
+                    build.setListener(null);
+                })
                 .show();
     }
 }
